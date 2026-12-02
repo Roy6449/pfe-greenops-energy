@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # 🌿 Data-Driven Energy — Détection prédictive d'anomalies énergétiques (LeanOps & GreenOps)
 
 Application de prédiction de consommation électrique horaire et de détection d'anomalies sur 3 bâtiments universitaires du 
@@ -26,6 +25,15 @@ consommation).
    - Dashboard interactif **Streamlit + Plotly** (sélection de bâtiment, comparaison des méthodes d'anomalies, journal 
 d'alertes et simulateur d'inférence en direct).
    - API REST **FastAPI** (`src/api.py`) exposant le modèle entraîné (`models/lgbm_energy.joblib`).
+
+---
+
+## Pré-requis
+
+- **Docker** : recommandé pour encapsuler et lancer l'application dans un environnement reproductible.
+- **Python 3.10+** avec **`uv`** ou **`venv` + `pip`** pour une exécution locale.
+- **Dépendances figées (`requirements.txt`)** : les versions des librairies (notamment **LightGBM** et l'écosystème 
+data/API/dashboard) sont figées pour éviter les erreurs de compatibilité.
 
 ---
 
